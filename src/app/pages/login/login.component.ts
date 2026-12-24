@@ -5,4 +5,5 @@ import { Component } from '@angular/core';
   standalone: true,
   template: `<main><h2>Login</h2><p>Authentication form placeholder.</p></main>`
 })
-export class LoginComponent {}
+export class LoginComponent {} 
+//jhyhgygug
